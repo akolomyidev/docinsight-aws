@@ -424,3 +424,20 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# AWS SAM
+.aws-sam/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.DS_Store
